@@ -16,7 +16,7 @@ dependencies = [
 
 
     "torch>=2.5.1",
-    "transformers>=4.48.0",
+    "transformers>=5.5.0",
     "smolagents>=1.2.2",
 ]
 
